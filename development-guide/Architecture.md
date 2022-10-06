@@ -1,18 +1,18 @@
 # Architecture
 
-<div style="center"><img src="../images/plugin_manager.png" alt="diagram on how plugin manager is integrated with the user application"/></div>
+<div style="center"><img src="https://github.com/awslabs/aws-advanced-jdbc-wrapper/blob/main/docs/images/plugin_manager.png" alt="diagram on how plugin manager is integrated with the user application"/></div>
 
-The AWS Advanced JDBC Wrapper contains 5 main components:
+The AWS Advanced JDBC Driver contains 5 main components:
 
 1. The wrapper classes
-2. The [connection plugin manager](./PluginManager.md)
-3. The [loadable and extensible plugins](./LoadablePlugins.md)
-4. The [plugin service](./PluginService.md)
+2. The [connection plugin manager](PluginManager)
+3. The [loadable and extensible plugins](LoadablePlugins)
+4. The [plugin service](PluginService)
 5. The host list providers
 
 The wrapper classes ensures all JDBC method calls are redirected to be handled by the connection plugin manager.
 
-The connection plugin manager handles all the loaded or registered plugins and sends the JDBC method call to be executed by all plugins [**subscribed**](./LoadablePlugins.md#subscribed-methods) to that method.
+The connection plugin manager handles all the loaded or registered plugins and sends the JDBC method call to be executed by all plugins [**subscribed**](LoadablePlugins#subscribed-methods) to that method.
 
 During execution, plugins may utilize the plugin service to help its execution by retrieving or updating:
 

@@ -1,5 +1,5 @@
 ## Plugin Service
-<div style="center"><img src="../images/plugin_service.png" alt="diagram for the plugin service design"/></div>
+<div style="center"><img src="https://github.com/awslabs/aws-advanced-jdbc-wrapper/tree/main/docs/images/plugin_service.png" alt="diagram for the plugin service design"/></div>
 
 The plugin service retrieves and updates the current connection and its relevant host information.
 
